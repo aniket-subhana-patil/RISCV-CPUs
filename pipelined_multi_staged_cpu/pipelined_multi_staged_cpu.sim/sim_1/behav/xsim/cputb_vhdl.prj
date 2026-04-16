@@ -1,0 +1,32 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/isa_riscv.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/riscv_cpu_pkg.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/sll_n.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/srl_n.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/sra_n.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/slt_n.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/sltu_n.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/alu.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/control_logic.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/mux_2_1.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/program_counter.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/inst_memory.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/reg_bank_ID.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/register_file.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/extension.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/reg_bank_EX.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/hazard_control.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/mux_4_1.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/reg_bank_MEM.vhd" \
+
+vhdl2008 xil_defaultlib  \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/data_memory.vhd" \
+
+vhdl xil_defaultlib  \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/reg_bank_WB.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/multi_stage_cpu.vhd" \
+"../../../../pipelined_multi_staged_cpu.srcs/sim_1/imports/riscv_5_stage_pipelined/cputb.vhd" \
+
+# Do not sort compile order
+nosort

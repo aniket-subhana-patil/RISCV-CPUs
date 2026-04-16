@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="cputb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="cputb" />
+            <top_module name="isa_riscv" />
+            <top_module name="riscv_cpu_pkg" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="40.550 ns"></ZoomStartTime>
+      <ZoomEndTime time="197.051 ns"></ZoomEndTime>
+      <Cursor1Time time="87.950 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="215"></NameColumnWidth>
+      <ValueColumnWidth column_width="94"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="20" />
+   <wvobject fp_name="/cputb/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/clk_inst_mem" type="logic">
+      <obj_property name="ElementShortName">clk_inst_mem</obj_property>
+      <obj_property name="ObjectShortName">clk_inst_mem</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/inst_mem_data_in" type="array">
+      <obj_property name="ElementShortName">inst_mem_data_in[31:0]</obj_property>
+      <obj_property name="ObjectShortName">inst_mem_data_in[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/inst_mem_addr_in" type="array">
+      <obj_property name="ElementShortName">inst_mem_addr_in[6:0]</obj_property>
+      <obj_property name="ObjectShortName">inst_mem_addr_in[6:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/RESULT" type="array">
+      <obj_property name="ElementShortName">RESULT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RESULT[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/CPU/ALU/a" type="array">
+      <obj_property name="ElementShortName">a[31:0]</obj_property>
+      <obj_property name="ObjectShortName">a[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/CPU/ALU/b" type="array">
+      <obj_property name="ElementShortName">b[31:0]</obj_property>
+      <obj_property name="ObjectShortName">b[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/CPU/REG_EX/pc_current_ex" type="array">
+      <obj_property name="ElementShortName">pc_current_ex[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_current_ex[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/CPU/ALU/f_zero" type="logic">
+      <obj_property name="ElementShortName">f_zero</obj_property>
+      <obj_property name="ObjectShortName">f_zero</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/CPU/branch_ex" type="logic">
+      <obj_property name="ElementShortName">branch_ex</obj_property>
+      <obj_property name="ObjectShortName">branch_ex</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/CPU/f_branch" type="logic">
+      <obj_property name="ElementShortName">f_branch</obj_property>
+      <obj_property name="ObjectShortName">f_branch</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/CPU/pc_src_sel" type="logic">
+      <obj_property name="ElementShortName">pc_src_sel</obj_property>
+      <obj_property name="ObjectShortName">pc_src_sel</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/CPU/data_mem/addr_read" type="array">
+      <obj_property name="ElementShortName">addr_read[7:0]</obj_property>
+      <obj_property name="ObjectShortName">addr_read[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/CPU/data_mem/data_read" type="array">
+      <obj_property name="ElementShortName">data_read[31:0]</obj_property>
+      <obj_property name="ObjectShortName">data_read[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/CPU/data_mem/write_en" type="logic">
+      <obj_property name="ElementShortName">write_en</obj_property>
+      <obj_property name="ObjectShortName">write_en</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/CPU/data_mem/funct3" type="array">
+      <obj_property name="ElementShortName">funct3[2:0]</obj_property>
+      <obj_property name="ObjectShortName">funct3[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/CPU/data_mem/data_write" type="array">
+      <obj_property name="ElementShortName">data_write[31:0]</obj_property>
+      <obj_property name="ObjectShortName">data_write[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/CPU/data_mem/addr_write" type="array">
+      <obj_property name="ElementShortName">addr_write[7:0]</obj_property>
+      <obj_property name="ObjectShortName">addr_write[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cputb/CPU/data_mem/write_en" type="logic">
+      <obj_property name="ElementShortName">write_en</obj_property>
+      <obj_property name="ObjectShortName">write_en</obj_property>
+   </wvobject>
+</wave_config>

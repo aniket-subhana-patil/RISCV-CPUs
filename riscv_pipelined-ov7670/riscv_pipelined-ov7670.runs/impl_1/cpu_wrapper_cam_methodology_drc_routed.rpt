@@ -1,0 +1,457 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sun Mar 22 19:06:11 2026
+| Host         : LAPTOP-22R5AQ3I running 64-bit major release  (build 9200)
+| Command      : report_methodology -file cpu_wrapper_cam_methodology_drc_routed.rpt -pb cpu_wrapper_cam_methodology_drc_routed.pb -rpx cpu_wrapper_cam_methodology_drc_routed.rpx
+| Design       : cpu_wrapper_cam
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Fully Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max checks: <unlimited>
+             Checks found: 78
++-----------+------------------+------------------------------------------------------------------+--------+
+| Rule      | Severity         | Description                                                      | Checks |
++-----------+------------------+------------------------------------------------------------------+--------+
+| TIMING-4  | Critical Warning | Invalid primary clock redefinition on a clock tree               | 1      |
+| TIMING-17 | Critical Warning | Non-clocked sequential cell                                      | 49     |
+| TIMING-27 | Critical Warning | Invalid primary clock on hierarchical pin                        | 1      |
+| CKLD-2    | Warning          | Clock Net has IO Driver, not a Clock Buf, and/or non-Clock loads | 1      |
+| HPDR-1    | Warning          | Port pin direction inconsistency                                 | 1      |
+| LUTAR-1   | Warning          | LUT drives async reset alert                                     | 3      |
+| SYNTH-6   | Warning          | Timing of a RAM block might be sub-optimal                       | 3      |
+| TIMING-18 | Warning          | Missing input or output delay                                    | 17     |
+| TIMING-20 | Warning          | Non-clocked latch                                                | 1      |
+| LATCH-1   | Advisory         | Existing latches in the design                                   | 1      |
++-----------+------------------+------------------------------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+TIMING-4#1 Critical Warning
+Invalid primary clock redefinition on a clock tree  
+Invalid clock redefinition on a clock tree. The primary clock clk_tri/inst/clk is defined downstream of clock sys_clk_pin and overrides its insertion delay and/or waveform definition
+Related violations: <none>
+
+TIMING-17#1 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/addr_reg_reg[0]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#2 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/addr_reg_reg[10]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#3 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/addr_reg_reg[11]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#4 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/addr_reg_reg[12]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#5 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/addr_reg_reg[1]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#6 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/addr_reg_reg[2]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#7 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/addr_reg_reg[3]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#8 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/addr_reg_reg[4]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#9 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/addr_reg_reg[5]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#10 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/addr_reg_reg[6]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#11 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/addr_reg_reg[7]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#12 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/addr_reg_reg[8]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#13 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/addr_reg_reg[9]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#14 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/duty_reg/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#15 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hcount_reg[0]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#16 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hcount_reg[1]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#17 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hcount_reg[2]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#18 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hcount_reg[3]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#19 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hcount_reg[4]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#20 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hcount_reg[5]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#21 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hcount_reg[6]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#22 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hcount_reg[7]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#23 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hcount_reg[8]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#24 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hcount_reg[9]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#25 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hold_data_reg[10]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#26 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hold_data_reg[11]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#27 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hold_data_reg[12]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#28 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hold_data_reg[13]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#29 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hold_data_reg[14]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#30 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hold_data_reg[15]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#31 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hold_data_reg[8]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#32 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/hold_data_reg[9]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#33 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/latched_data_reg[0]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#34 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/latched_data_reg[1]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#35 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/latched_data_reg[2]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#36 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/latched_data_reg[3]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#37 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/latched_data_reg[4]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#38 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/latched_data_reg[5]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#39 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/latched_data_reg[6]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#40 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/latched_data_reg[7]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#41 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/latched_href_reg/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#42 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/latched_vsync_reg/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#43 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/sample_h_reg[0]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#44 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/sample_h_reg[1]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#45 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/sample_h_reg[2]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#46 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/sample_v_reg[0]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#47 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/sample_v_reg[1]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#48 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/sample_v_reg[2]/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-17#49 Critical Warning
+Non-clocked sequential cell  
+The clock pin multi_stage_cpu/cam_sim/ovcap/we_reg_reg/C is not reached by a timing clock
+Related violations: <none>
+
+TIMING-27#1 Critical Warning
+Invalid primary clock on hierarchical pin  
+A primary clock clk_tri/inst/clk is created on an inappropriate internal pin clk_tri/inst/clk. It is not recommended to create a primary clock on a hierarchical pin when its driver pin has a fanout connected to multiple clock pins
+Related violations: <none>
+
+CKLD-2#1 Warning
+Clock Net has IO Driver, not a Clock Buf, and/or non-Clock loads  
+Clock net clk_IBUF is directly driven by an IO rather than a Clock Buffer or may be an IO driving a mix of Clock Buffer and non-Clock loads. This connectivity should be reviewed and corrected as appropriate. Driver(s): refresh_counter_reg[0]/C, refresh_counter_reg[10]/C,
+refresh_counter_reg[11]/C, refresh_counter_reg[12]/C,
+refresh_counter_reg[13]/C, refresh_counter_reg[14]/C,
+refresh_counter_reg[15]/C, refresh_counter_reg[16]/C,
+refresh_counter_reg[1]/C, refresh_counter_reg[2]/C,
+refresh_counter_reg[3]/C, refresh_counter_reg[4]/C,
+refresh_counter_reg[5]/C, refresh_counter_reg[6]/C,
+refresh_counter_reg[8]/C (the first 15 of 19 listed)
+Related violations: <none>
+
+HPDR-1#1 Warning
+Port pin direction inconsistency  
+Hierarchical port(pin) OV7670_SIOD direction INOUT is not consistent with the directions of the cell pins/ports found at that level of the netlist hierarchy. Please review the design and consider changing the port(pin) direction. Both drivers and loads were expected for the net (OV7670_SIOD) connected to this Port, but both were not found.
+Related violations: <none>
+
+LUTAR-1#1 Warning
+LUT drives async reset alert  
+LUT cell multi_stage_cpu/REG_EX/inst_mem_id[31]_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) multi_stage_cpu/REG_ID/pc_next_id_reg[25]/CLR,
+multi_stage_cpu/REG_ID/pc_next_id_reg[26]/CLR,
+multi_stage_cpu/REG_ID/pc_next_id_reg[27]/CLR,
+multi_stage_cpu/REG_ID/pc_next_id_reg[28]/CLR,
+multi_stage_cpu/REG_ID/pc_next_id_reg[29]/CLR,
+multi_stage_cpu/REG_ID/pc_next_id_reg[2]/CLR,
+multi_stage_cpu/REG_ID/pc_next_id_reg[30]/CLR,
+multi_stage_cpu/REG_ID/pc_next_id_reg[31]/CLR,
+multi_stage_cpu/REG_ID/pc_next_id_reg[3]/CLR,
+multi_stage_cpu/REG_ID/pc_next_id_reg[4]/CLR,
+multi_stage_cpu/REG_ID/pc_next_id_reg[5]/CLR,
+multi_stage_cpu/REG_ID/pc_next_id_reg[6]/CLR,
+multi_stage_cpu/REG_ID/pc_next_id_reg[7]/CLR,
+multi_stage_cpu/REG_ID/pc_next_id_reg[8]/CLR,
+multi_stage_cpu/REG_ID/pc_next_id_reg[9]/CLR
+ (the first 15 of 278 listed). The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+LUTAR-1#2 Warning
+LUT drives async reset alert  
+LUT cell multi_stage_cpu/REG_ID/mem_write_ex_reg_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) multi_stage_cpu/REG_EX/mem_write_ex_reg_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+LUTAR-1#3 Warning
+LUT drives async reset alert  
+LUT cell multi_stage_cpu/REG_ID/mem_write_ex_reg_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) multi_stage_cpu/REG_EX/mem_write_ex_reg_C/CLR
+multi_stage_cpu/REG_EX/mem_write_ex_reg_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+SYNTH-6#1 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance multi_stage_cpu/data_mem_cam/int_mem_reg_0, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#2 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance multi_stage_cpu/data_mem_cam/int_mem_reg_2, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+SYNTH-6#3 Warning
+Timing of a RAM block might be sub-optimal  
+The timing for the instance multi_stage_cpu/data_mem_cam/int_mem_reg_3, implemented as a RAM block, might be sub-optimal as no output register was merged into the block.
+Related violations: <none>
+
+TIMING-18#1 Warning
+Missing input or output delay  
+An input delay is missing on rst relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#2 Warning
+Missing input or output delay  
+An output delay is missing on an[0] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#3 Warning
+Missing input or output delay  
+An output delay is missing on an[1] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#4 Warning
+Missing input or output delay  
+An output delay is missing on an[2] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#5 Warning
+Missing input or output delay  
+An output delay is missing on an[3] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#6 Warning
+Missing input or output delay  
+An output delay is missing on an[4] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#7 Warning
+Missing input or output delay  
+An output delay is missing on an[5] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#8 Warning
+Missing input or output delay  
+An output delay is missing on an[6] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#9 Warning
+Missing input or output delay  
+An output delay is missing on an[7] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#10 Warning
+Missing input or output delay  
+An output delay is missing on seg[0] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#11 Warning
+Missing input or output delay  
+An output delay is missing on seg[1] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#12 Warning
+Missing input or output delay  
+An output delay is missing on seg[2] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#13 Warning
+Missing input or output delay  
+An output delay is missing on seg[3] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#14 Warning
+Missing input or output delay  
+An output delay is missing on seg[4] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#15 Warning
+Missing input or output delay  
+An output delay is missing on seg[5] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#16 Warning
+Missing input or output delay  
+An output delay is missing on seg[6] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#17 Warning
+Missing input or output delay  
+An output delay is missing on seg[7] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-20#1 Warning
+Non-clocked latch  
+The latch multi_stage_cpu/REG_EX/mem_write_ex_reg_LDC cannot be properly analyzed as its control pin multi_stage_cpu/REG_EX/mem_write_ex_reg_LDC/G is not reached by a timing clock
+Related violations: <none>
+
+LATCH-1#1 Advisory
+Existing latches in the design  
+There are 1 latches found in the design. Inferred latches are often the result of HDL coding mistakes, such as incomplete if or case statements.
+Related violations: <none>
+
+

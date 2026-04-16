@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1774202640" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/multi_stage_cpu.dcp">
+  <File Type="PA-TCL" Name="cpu_wrapper_cam.tcl"/>
+  <File Type="REPORTS-TCL" Name="cpu_wrapper_cam_reports.tcl"/>
+  <File Type="RDS-RDS" Name="cpu_wrapper_cam.vds"/>
+  <File Type="RDS-PROPCONSTRS" Name="cpu_wrapper_cam_drc_synth.rpt"/>
+  <File Type="RDS-UTIL" Name="cpu_wrapper_cam_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="cpu_wrapper_cam_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="cpu_wrapper_cam.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="cpu_wrapper_cam_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="cpu_wrapper_cam_timing_summary_synth.pb"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/riscv_cpu.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/riscv_cpu.vhd"/>
+        <Attr Name="ImportTime" Val="1764781785"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/adder_n.vhd">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/adder_n.vhd"/>
+        <Attr Name="ImportTime" Val="1765285623"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/and_n.vhd">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/and_n.vhd"/>
+        <Attr Name="ImportTime" Val="1765285623"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/data_memory.vhd">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/data_memory.vhd"/>
+        <Attr Name="ImportTime" Val="1773062478"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/debounce.vhd">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/debounce.vhd"/>
+        <Attr Name="ImportTime" Val="1772807561"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/or_n.vhd">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/or_n.vhd"/>
+        <Attr Name="ImportTime" Val="1765285623"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/sub_n.vhd">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/sub_n.vhd"/>
+        <Attr Name="ImportTime" Val="1765285623"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/top_vga.vhd">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/top_vga.vhd"/>
+        <Attr Name="ImportTime" Val="1772725409"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/xor_n.vhd">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/xor_n.vhd"/>
+        <Attr Name="ImportTime" Val="1765285623"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/camera_sim.vhd">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/camera_sim.vhd"/>
+        <Attr Name="ImportTime" Val="1773429626"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/alu_tb.vhd">
+      <FileInfo>
+        <Attr Name="UserDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/alu_tb.vhd"/>
+        <Attr Name="ImportTime" Val="1765285623"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/OV7670_capture.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/OV7670_capture.vhd"/>
+        <Attr Name="ImportTime" Val="1772908370"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/OV7670_registers.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/OV7670_registers.vhd"/>
+        <Attr Name="ImportTime" Val="1772902565"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/Project1_top.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/Project1_top.vhd"/>
+        <Attr Name="ImportTime" Val="1772905211"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/isa_riscv.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/isa_riscv.vhd"/>
+        <Attr Name="ImportTime" Val="1764873530"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/riscv_cpu_pkg.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/riscv_cpu_pkg.vhd"/>
+        <Attr Name="ImportTime" Val="1765285634"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/sll_n.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/sll_n.vhd"/>
+        <Attr Name="ImportTime" Val="1772981856"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/srl_n.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/srl_n.vhd"/>
+        <Attr Name="ImportTime" Val="1772981881"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/sra_n.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/sra_n.vhd"/>
+        <Attr Name="ImportTime" Val="1772981871"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/slt_n.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/slt_n.vhd"/>
+        <Attr Name="ImportTime" Val="1765285623"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/sltu_n.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/sltu_n.vhd"/>
+        <Attr Name="ImportTime" Val="1765285623"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/alu.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/alu.vhd"/>
+        <Attr Name="ImportTime" Val="1772971817"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/control_logic.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/mux_2_1.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/mux_2_1.vhd"/>
+        <Attr Name="ImportTime" Val="1772530433"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/program_counter.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/program_counter.vhd"/>
+        <Attr Name="ImportTime" Val="1772365781"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/inst_memory.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/inst_memory.vhd"/>
+        <Attr Name="ImportTime" Val="1773574189"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/reg_bank_ID.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/reg_bank_ID.vhd"/>
+        <Attr Name="ImportTime" Val="1773077355"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/register_file.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/register_file.vhd"/>
+        <Attr Name="ImportTime" Val="1772564363"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/extension.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/extension.vhd"/>
+        <Attr Name="ImportTime" Val="1773053007"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/reg_bank_EX.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/reg_bank_EX.vhd"/>
+        <Attr Name="ImportTime" Val="1773077452"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/hazard_control.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/hazard_control.vhd"/>
+        <Attr Name="ImportTime" Val="1772556152"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/mux_4_1.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/mux_4_1.vhd"/>
+        <Attr Name="ImportTime" Val="1772468218"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/reg_bank_MEM.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/reg_bank_MEM.vhd"/>
+        <Attr Name="ImportTime" Val="1773077782"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/framebuffer.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/framebuffer.vhd"/>
+        <Attr Name="ImportTime" Val="1773507134"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/vga_module.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/vga_module.vhd"/>
+        <Attr Name="ImportTime" Val="1773486548"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/reg_bank_WB.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/reg_bank_WB.vhd"/>
+        <Attr Name="ImportTime" Val="1773077743"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/multi_stage_cpu.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/multi_stage_cpu.vhd"/>
+        <Attr Name="ImportTime" Val="1773506391"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/ov7670_driver.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/ov7670_driver.vhd"/>
+        <Attr Name="ImportTime" Val="1772834166"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_pipelined_cam_sim/sccb.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/sccb.vhd"/>
+        <Attr Name="ImportTime" Val="1772820311"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/riscv_5_stage_pipelined/cpu_wrapper.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_stage_pipelined/cpu_wrapper.vhd"/>
+        <Attr Name="ImportTime" Val="1772995235"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="cpu_wrapper_cam"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/riscv_5_pipelined_cam_sim/constraints.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../riscv_5_pipelined_cam_sim/constraints.xdc"/>
+        <Attr Name="ImportTime" Val="1772637825"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/multi_stage_cpu.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2025"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="clk_triple"/>
+</GenRun>

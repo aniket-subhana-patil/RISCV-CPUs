@@ -1,0 +1,38 @@
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot cputb_behav xil_defaultlib.cputb -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package xil_defaultlib.isa_riscv
+Compiling package xil_defaultlib.riscv_cpu_pkg
+Compiling architecture behavioral of entity xil_defaultlib.mux_2_1 [mux_2_1_default]
+Compiling architecture behav of entity xil_defaultlib.program_counter [program_counter_default]
+Compiling architecture behav of entity xil_defaultlib.inst_memory [inst_memory_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg_bank_ID [reg_bank_id_default]
+Compiling architecture behavioral of entity xil_defaultlib.control_logic [control_logic_default]
+Compiling architecture behavioral of entity xil_defaultlib.register_file [\register_file(size=32)\]
+Compiling architecture behavioral of entity xil_defaultlib.extension [extension_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg_bank_EX [reg_bank_ex_default]
+Compiling architecture behavioral of entity xil_defaultlib.hazard_control [hazard_control_default]
+Compiling architecture behavioral of entity xil_defaultlib.mux_4_1 [mux_4_1_default]
+Compiling architecture behavioral of entity xil_defaultlib.sll_n [sll_n_default]
+Compiling architecture behavioral of entity xil_defaultlib.srl_n [srl_n_default]
+Compiling architecture behavioral of entity xil_defaultlib.sra_n [sra_n_default]
+Compiling architecture behavioral of entity xil_defaultlib.slt_n [slt_n_default]
+Compiling architecture behavioral of entity xil_defaultlib.sltu_n [sltu_n_default]
+Compiling architecture behav of entity xil_defaultlib.alu [alu_default]
+Compiling architecture behavioral of entity xil_defaultlib.reg_bank_MEM [reg_bank_mem_default]
+Compiling architecture behav of entity xil_defaultlib.data_memory [\data_memory(mem_size=256)\]
+Compiling architecture behavioral of entity xil_defaultlib.reg_bank_WB [reg_bank_wb_default]
+Compiling architecture behavioral of entity xil_defaultlib.multi_stage_cpu [multi_stage_cpu_default]
+Compiling architecture behavioral of entity xil_defaultlib.cputb
+Built simulation snapshot cputb_behav

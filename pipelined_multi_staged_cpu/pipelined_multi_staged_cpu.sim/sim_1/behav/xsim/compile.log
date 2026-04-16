@@ -1,0 +1,6 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Aniket Patil/ACPU/Excercises/pipelined_multi_staged_cpu/pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/inst_memory.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'inst_memory'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Aniket Patil/ACPU/Excercises/pipelined_multi_staged_cpu/pipelined_multi_staged_cpu.srcs/sources_1/imports/riscv_5_stage_pipelined/multi_stage_cpu.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'multi_stage_cpu'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Aniket Patil/ACPU/Excercises/pipelined_multi_staged_cpu/pipelined_multi_staged_cpu.srcs/sim_1/imports/riscv_5_stage_pipelined/cputb.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'cputb'
